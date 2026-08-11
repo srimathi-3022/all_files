@@ -1,0 +1,25 @@
+@import "tailwindcss";
+
+@theme {
+  --color-accent-cyan: #00d2ff;
+  --color-accent-purple: #3a7bd5;
+}
+
+:root {
+  --accent-cyan: #0088cc;
+  --success: #10b981;
+  --error: #ef4444;
+  --warning: #f59e0b;
+}
+
+body {
+  background: radial-gradient(circle at 15% 50%, rgba(30, 20, 60, 0.4), transparent 50%),
+    radial-gradient(circle at 85% 30%, rgba(10, 50, 70, 0.5), transparent 50%),
+    #020617;
+  /* slate-950 base */
+  background-attachment: fixed;
+  color: #e2e8f0;
+  /* slate-200 */
+  font-family: 'Inter', sans-serif;
+  min-height: 100vh;
+}
