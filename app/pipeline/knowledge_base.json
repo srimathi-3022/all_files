@@ -1,0 +1,44 @@
+{
+  "rules": [
+    {
+      "id": "RULE_001",
+      "rule_text": "CPT 99213 (Office Visit) requires a standard Diagnosis (e.g. Z00.00). Cannot be billed with surgical modifiers.",
+      "keywords": ["99213", "office", "visit", "modifier", "surgical", "diagnosis", "z00.00"]
+    },
+    {
+      "id": "RULE_002",
+      "rule_text": "CPT 99214 (Office Visit) requires a standard Diagnosis (e.g. Z00.00). Cannot be billed with surgical modifiers.",
+      "keywords": ["99214", "office", "visit", "modifier", "surgical", "diagnosis", "z00.00"]
+    },
+    {
+      "id": "RULE_003",
+      "rule_text": "CPT 3288F cannot be billed with Amount $0, but the OCR extracted $0.",
+      "keywords": ["3288f", "amount", "0", "zero", "quality", "data"]
+    },
+    {
+      "id": "RULE_004",
+      "rule_text": "CPT 36415 (Venipuncture) requires a valid blood test diagnosis. It should be billed with appropriate lab services.",
+      "keywords": ["36415", "venipuncture", "blood", "test", "lab"]
+    },
+    {
+      "id": "RULE_005",
+      "rule_text": "Modifier 25 should only be appended to E/M codes (like 99213, 99214) when a significant, separately identifiable service is performed on the same day.",
+      "keywords": ["modifier", "25", "e/m", "99213", "99214", "separately", "identifiable"]
+    },
+    {
+      "id": "RULE_006",
+      "rule_text": "Preventive medicine codes (e.g., 99381-99397) cannot be billed with a primary diagnosis indicating an acute illness.",
+      "keywords": ["preventive", "medicine", "99381", "99397", "acute", "illness", "diagnosis"]
+    },
+    {
+      "id": "RULE_007",
+      "rule_text": "CPT 81002 (Urinalysis, non-automated) should not be billed with CPT 81003 (Urinalysis, automated) on the same date of service.",
+      "keywords": ["81002", "81003", "urinalysis", "automated", "non-automated"]
+    },
+    {
+      "id": "RULE_008",
+      "rule_text": "Diagnosis code J01.90 (Acute sinusitis) is not typically appropriate as the primary diagnosis for a routine preventive screening.",
+      "keywords": ["j01.90", "acute", "sinusitis", "routine", "preventive", "screening"]
+    }
+  ]
+}
